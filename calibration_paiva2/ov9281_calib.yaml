@@ -1,0 +1,24 @@
+%YAML:1.0
+---
+model: pinhole
+image_width: 1280
+image_height: 800
+board_cols: 7
+board_rows: 7
+square_mm: 29.125
+n_images: 31
+rms_px: 1.2474359034476323
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 989.83681257807245, 0., 567.81569288000196, 0.,
+       1001.6210496573806, 439.84007634114732, 0., 0., 1. ]
+dist_coeffs: !!opencv-matrix
+   rows: 1
+   cols: 5
+   dt: d
+   data: [ -0.1241472462404546, 0.37143513281548279,
+       -0.0021621634537042659, -0.0026044201920244208,
+       -0.38625647216692305 ]
+date: "2026-11-21 14:21"

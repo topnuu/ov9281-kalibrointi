@@ -1,0 +1,7 @@
+# Kalibrointikuvat näyttävät kodin sisätiloja, ei julkiseen repoon
+calibration*/images/
+testi/
+
+# Pythonin välitiedostot
+__pycache__/
+*.pyc
