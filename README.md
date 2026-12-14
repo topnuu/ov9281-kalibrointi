@@ -27,11 +27,11 @@ Metrin etäisyydellä yksi pikseli vastaa noin millimetriä, joten virhe on kiek
 | 21.11.2026 | 2 | päivänvalo | pöydällä | 31 | 1,25 |
 | 21.11.2026 | 1 | päivänvalo | pöydällä | 38 | **1,06** |
 
-Havainnot:
+Eniten virheeseen vaikutti laudan tasaisuus. Molemmat laudat ovat puisia ja taitettavia, ja kun lauta oli pöydällä ja liikutin kameraa, virhe pieneni noin neljänneksen. Valon määrä ei näkynyt tuloksissa.
 
-- **Laudan tasaisuus ratkaisee.** Molemmat laudat ovat puisia ja taitettavia. Kun lauta oli pöydällä ja kameraa liikutettiin, virhe pieneni noin neljänneksen. Valon määrä ei vaikuttanut virheeseen.
-- **Objektiivin keskipiste on noin 100 px sivussa** kuvan keskeltä, ja se pysyi samana kaikissa kokeissa. Kalibrointi korjaa tämän.
-- **Polttoväli muuttui päivien välillä noin 2 %**, todennäköisesti koska tarkennus liikkui. Tarkennus pitää lukita ennen lopullista kalibrointia.
+Objektiivin keskipiste on noin 100 px sivussa kuvan keskeltä, ja siirtymä pysyi samana kaikissa kokeissa. Kalibrointi korjaa sen.
+
+Polttoväli muuttui päivien välillä noin 2 %. Todennäköisin syy on, että tarkennus liikkui, joten lukitsen sen ennen lopullista kalibrointia.
 
 ## Kuvanopeus
 

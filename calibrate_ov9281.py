@@ -28,7 +28,7 @@ def parse_args():
     p.add_argument("--camera", type=int, default=0, help="kameran indeksi (0, 1, ...)")
     p.add_argument("--cols", type=int, default=9, help="sisäkulmia vaakasuunnassa")
     p.add_argument("--rows", type=int, default=6, help="sisäkulmia pystysuunnassa")
-    p.add_argument("--square", type=float, required=True, help="ruudun sivu millimetreinä (mittaa tulosteesta!)")
+    p.add_argument("--square", type=float, required=True, help="ruudun sivu millimetreinä, mitattuna tulosteesta")
     p.add_argument("--width", type=int, default=1280)
     p.add_argument("--height", type=int, default=800)
     p.add_argument("--fps", type=int, default=120)
@@ -84,7 +84,7 @@ def find_corners(gray, pattern):
     ok, corners = cv2.findChessboardCornersSB(gray, pattern, flags)
     if ok:
         return ok, corners
-    # Varalla klassinen tunnistus + subpikselitarkennus
+    # Jos SB-tunnistus ei löydä kulmia, kokeillaan klassista tunnistusta ja tarkennetaan subpikseleihin
     flags = cv2.CALIB_CB_ADAPTIVE_THRESH | cv2.CALIB_CB_NORMALIZE_IMAGE
     ok, corners = cv2.findChessboardCorners(gray, pattern, flags)
     if ok:
@@ -221,7 +221,7 @@ def main():
             print(f"Tallennettu {name}")
         if key in (ord("c"), ord("C")):
             if len(img_pts) < 10:
-                print(f"Liian vähän kuvia ({len(img_pts)}). Ota vähintään 15.")
+                print(f"Kuvia on vasta {len(img_pts)}. Ota ainakin 15, laskenta alkaa 10 kuvasta.")
                 continue
             busy = view.copy()
             cv2.putText(busy, "Lasketaan kalibrointia... katso tulos komentoikkunasta",
